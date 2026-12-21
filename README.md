@@ -11,7 +11,7 @@ My work covers survey sampling, optimum stratification, distribution fitting, cl
 | [stratifyR](https://github.com/karunaredz/stratifyR) | Optimum stratification and sample allocation for survey populations, with a Shiny app | [![CRAN](https://www.r-pkg.org/badges/version/stratifyR)](https://CRAN.R-project.org/package=stratifyR) |
 | [FitVerse](https://github.com/karunaredz/FitVerse) | Parametric distribution fitting across 52 families, with diagnostics and a Shiny app | [![CRAN](https://www.r-pkg.org/badges/version/FitVerse)](https://CRAN.R-project.org/package=FitVerse) |
 | [multistrata](https://github.com/karunaredz/multistrata) | Joint multivariate optimum stratification and sample allocation for complex surveys | Submitted to CRAN |
-| [clusta](https://github.com/karunaredz/clusta) | Spectral, distribution-aware clustering (S-MPDP) | Submitted to CRAN |
+| [clusta](https://github.com/karunaredz/clusta) | Spectral, distribution-aware clustering (S-MPDP) | [![CRAN](https://www.r-pkg.org/badges/version/clusta)](https://CRAN.R-project.org/package=clusta) |
 
 ## Areas of work
 
