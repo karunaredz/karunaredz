@@ -1,23 +1,60 @@
-# Hi, I'm Karuna Reddy
+## Hi, I'm Karuna Reddy
 
-I am a data scientist and statistician at the University of Auckland, where I am Deputy Director of Data Science Academic Programme and a Professional Teaching Fellow, Data Science, in the School of Computer Science.
+I am a data scientist and survey statistician at the University of Auckland, and Deputy
+Director of the Data Science Academic Programme and a Professional Teaching Fellow,
+Data Science, in the School of Computer Science.
 
-My work covers survey sampling, optimum stratification, distribution fitting, clustering and applied machine learning. I like turning new statistical methods into practical, well-tested open-source tools.
+I work where statistics meets data engineering: building trusted data pipelines,
+predictive models that are evaluated honestly, and survey and sampling methods
+for official statistics. Before Auckland, I was a Research Fellow in Survey
+Statistics at the Australian National University and a lecturer in data science
+at The University of the South Pacific, where I was part of the data taskforce
+that analysed student data for the senior management team.
 
-## R packages
+My standard for any analysis: real data with its provenance recorded, every
+estimate with its uncertainty, evaluation on data the model has never seen,
+checks for fairness and for change over time, and code that anyone can rerun.
+
+---
+
+### Data science projects
+
+Built on real, openly licensed education data.
+
+| Repository | What it shows |
+| --- | --- |
+| [learning-analytics-pipeline](https://github.com/karunaredz/learning-analytics-pipeline) | Data engineering and statistics: checksummed ingestion of 10.6 million records, 19 data-quality rules, layered SQL models in DuckDB, data contracts, and an equity analysis with intervals, trend tests and adjusted models |
+| [student-retention-model](https://github.com/karunaredz/student-retention-model) | A prediction study: leakage-safe features, nested cross-validation, temporal hold-out, calibration, dataset-shift diagnosis, fairness audit with intervals, SHAP, model card, FastAPI service and Docker |
+| [snowflake-analytics-platform](https://github.com/karunaredz/snowflake-analytics-platform) | The same pipeline on Snowflake with governance built in: role separation, tag-based masking, row access policies, in-database scoring with SQL and Snowpark, streams and tasks, Time Travel, cost tracking, and a cell-by-cell reconciliation against DuckDB |
+| [enrolment-forecasting](https://github.com/karunaredz/enrolment-forecasting) | Five-year forecasts of New Zealand tertiary enrolments and EFTS: rolling-origin backtests, Diebold-Mariano tests, hierarchical reconciliation, and prediction intervals checked for calibration |
+
+**In progress:** a survey project with design-based weighting in R and text
+analysis of comments, and a dashboard that brings the results together.
+
+### R packages
+
+I like turning new statistical methods into practical, well-tested open-source tools.
 
 | Package | What it does | Status |
-|---|---|---|
+| --- | --- | --- |
 | [stratifyR](https://github.com/karunaredz/stratifyR) | Optimum stratification and sample allocation for survey populations, with a Shiny app | [![CRAN](https://www.r-pkg.org/badges/version/stratifyR)](https://CRAN.R-project.org/package=stratifyR) |
 | [FitVerse](https://github.com/karunaredz/FitVerse) | Parametric distribution fitting across 52 families, with diagnostics and a Shiny app | [![CRAN](https://www.r-pkg.org/badges/version/FitVerse)](https://CRAN.R-project.org/package=FitVerse) |
 | [multistrata](https://github.com/karunaredz/multistrata) | Joint multivariate optimum stratification and sample allocation for complex surveys | Submitted to CRAN |
 | [clusta](https://github.com/karunaredz/clusta) | Spectral, distribution-aware clustering (S-MPDP) | [![CRAN](https://www.r-pkg.org/badges/version/clusta)](https://CRAN.R-project.org/package=clusta) |
 
-## Areas of work
+### Tools
+
+- **Languages:** Python, R, SQL
+- **Data:** DuckDB, Snowflake (Snowpark, streams and tasks), pandas, pandera
+- **Modelling:** scikit-learn, statsmodels, time-series forecasting, survey methods, optimisation
+- **Engineering:** Git, GitHub Actions, Docker, FastAPI, uv, pytest
+- **Cloud:** AWS, Snowflake, Azure
+
+### Areas of work
 
 Survey methodology · Optimisation · Machine learning · Big data · Data science education
 
-## Find me
+### Find me
 
 - Blog: [karunaredz.github.io/blog](https://karunaredz.github.io/blog)
 - ORCID: [0000-0002-9467-4668](https://orcid.org/0000-0002-9467-4668)
