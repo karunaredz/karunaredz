@@ -23,7 +23,8 @@ Built on real, openly licensed education data, and one simulated survey where th
 true values are known. **Start with the
 [university-insights-dashboard](https://github.com/karunaredz/university-insights-dashboard)**,
 which brings the results of all five together
-([open the live app](https://karunaredz-insights.streamlit.app)).
+([open the live app](https://karunaredz-insights.streamlit.app)). The early-warning model
+also runs as a live API ([try a prediction](https://retention-model.onrender.com/docs)).
 
 | Repository | What it shows |
 | --- | --- |
@@ -33,6 +34,7 @@ which brings the results of all five together
 | [enrolment-forecasting](https://github.com/karunaredz/enrolment-forecasting) | Five-year forecasts of New Zealand tertiary enrolments and EFTS: rolling-origin backtests, Diebold-Mariano tests, hierarchical reconciliation, and prediction intervals checked for calibration |
 | [student-experience-survey](https://github.com/karunaredz/student-experience-survey) | A student survey analysed end to end: design weights, non-response adjustment and raking in R, reliability and factor analysis, topic and sentiment analysis of comments, and a Monte Carlo test of whether the weights remove bias |
 | [university-insights-dashboard](https://github.com/karunaredz/university-insights-dashboard) | A Streamlit app presenting all five projects in plain language, with every number traced to the commit and file it came from |
+| [retention-model-service](https://github.com/karunaredz/retention-model-service) | The early-warning model in production form: a checksum-verified, input-validated API, live on Render, and packaged for AWS Lambda and API Gateway in Terraform, tested in the Lambda emulator and security-scanned in CI |
 
 ### R packages
 
@@ -52,8 +54,8 @@ I like turning new statistical methods into practical, well-tested open-source t
 - **Languages:** Python, R, SQL
 - **Data:** DuckDB, Snowflake (Snowpark, streams and tasks), pandas, pandera
 - **Modelling:** scikit-learn, statsmodels, time-series forecasting, survey methods, optimisation
-- **Engineering:** Git, GitHub Actions, Docker, FastAPI, Streamlit, uv, pytest
-- **Cloud:** AWS, Snowflake, Azure
+- **Engineering:** Git, GitHub Actions, Docker, FastAPI, Streamlit, Terraform, uv, pytest
+- **Cloud:** AWS (Lambda, API Gateway, ECR), Snowflake, Render, Azure
 
 ### Areas of work
 
