@@ -22,7 +22,8 @@ checks for fairness and for change over time, and code that anyone can rerun.
 Built on real, openly licensed education data, and one simulated survey where the
 true values are known. **Start with the
 [university-insights-dashboard](https://github.com/karunaredz/university-insights-dashboard)**,
-which brings the results of all five together.
+which brings the results of all five together
+([open the live app](https://karunaredz-insights.streamlit.app)).
 
 | Repository | What it shows |
 | --- | --- |
