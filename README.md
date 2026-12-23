@@ -20,7 +20,9 @@ checks for fairness and for change over time, and code that anyone can rerun.
 ### Data science projects
 
 Built on real, openly licensed education data, and one simulated survey where the
-true values are known.
+true values are known. **Start with the
+[university-insights-dashboard](https://github.com/karunaredz/university-insights-dashboard)**,
+which brings the results of all five together.
 
 | Repository | What it shows |
 | --- | --- |
@@ -29,8 +31,7 @@ true values are known.
 | [snowflake-analytics-platform](https://github.com/karunaredz/snowflake-analytics-platform) | The same pipeline on Snowflake with governance built in: role separation, tag-based masking, row access policies, in-database scoring with SQL and Snowpark, streams and tasks, Time Travel, cost tracking, and a cell-by-cell reconciliation against DuckDB |
 | [enrolment-forecasting](https://github.com/karunaredz/enrolment-forecasting) | Five-year forecasts of New Zealand tertiary enrolments and EFTS: rolling-origin backtests, Diebold-Mariano tests, hierarchical reconciliation, and prediction intervals checked for calibration |
 | [student-experience-survey](https://github.com/karunaredz/student-experience-survey) | A student survey analysed end to end: design weights, non-response adjustment and raking in R, reliability and factor analysis, topic and sentiment analysis of comments, and a Monte Carlo test of whether the weights remove bias |
-
-**In progress:** a dashboard that brings the results together.
+| [university-insights-dashboard](https://github.com/karunaredz/university-insights-dashboard) | A Streamlit app presenting all five projects in plain language, with every number traced to the commit and file it came from |
 
 ### R packages
 
@@ -50,7 +51,7 @@ I like turning new statistical methods into practical, well-tested open-source t
 - **Languages:** Python, R, SQL
 - **Data:** DuckDB, Snowflake (Snowpark, streams and tasks), pandas, pandera
 - **Modelling:** scikit-learn, statsmodels, time-series forecasting, survey methods, optimisation
-- **Engineering:** Git, GitHub Actions, Docker, FastAPI, uv, pytest
+- **Engineering:** Git, GitHub Actions, Docker, FastAPI, Streamlit, uv, pytest
 - **Cloud:** AWS, Snowflake, Azure
 
 ### Areas of work
