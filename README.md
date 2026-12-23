@@ -19,7 +19,8 @@ checks for fairness and for change over time, and code that anyone can rerun.
 
 ### Data science projects
 
-Built on real, openly licensed education data.
+Built on real, openly licensed education data, and one simulated survey where the
+true values are known.
 
 | Repository | What it shows |
 | --- | --- |
@@ -27,11 +28,13 @@ Built on real, openly licensed education data.
 | [student-retention-model](https://github.com/karunaredz/student-retention-model) | A prediction study: leakage-safe features, nested cross-validation, temporal hold-out, calibration, dataset-shift diagnosis, fairness audit with intervals, SHAP, model card, FastAPI service and Docker |
 | [snowflake-analytics-platform](https://github.com/karunaredz/snowflake-analytics-platform) | The same pipeline on Snowflake with governance built in: role separation, tag-based masking, row access policies, in-database scoring with SQL and Snowpark, streams and tasks, Time Travel, cost tracking, and a cell-by-cell reconciliation against DuckDB |
 | [enrolment-forecasting](https://github.com/karunaredz/enrolment-forecasting) | Five-year forecasts of New Zealand tertiary enrolments and EFTS: rolling-origin backtests, Diebold-Mariano tests, hierarchical reconciliation, and prediction intervals checked for calibration |
+| [student-experience-survey](https://github.com/karunaredz/student-experience-survey) | A student survey analysed end to end: design weights, non-response adjustment and raking in R, reliability and factor analysis, topic and sentiment analysis of comments, and a Monte Carlo test of whether the weights remove bias |
 
-**In progress:** a survey project with design-based weighting in R and text
-analysis of comments, and a dashboard that brings the results together.
+**In progress:** a dashboard that brings the results together.
 
 ### R packages
+
+The packages are collected in [strataVerse](https://github.com/karunaredz/strataVerse).
 
 I like turning new statistical methods into practical, well-tested open-source tools.
 
